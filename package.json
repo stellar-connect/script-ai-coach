@@ -1,0 +1,17 @@
+{
+  "name": "script-ai-coach",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "대본쓰기를 위한 체크리스트 + AI 로그라인 코치 연결 서버",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0"
+  }
+}
